@@ -1,3 +1,7 @@
+## V0.3.2
+- Updating dependencies and technical migrations
+- Adjusted positioning of SpikedriverColony.
+
 ## V0.3.1
 - No-op just fixing the repo link on thunderstore and updated dependency to fix a bug.
 

@@ -8,7 +8,7 @@
 
 ![icon](https://raw.githubusercontent.com/Monster-Train-2-Modding-Group/MoreEvents-Reloaded/main/icon.png)
 
-MT2 Mod that adds the cavern events from MT1.
+MT2 Mod that adds the cavern events from MT1 along with some completely new events.
 
 ## Screenshots
 ![UnitQuestA](https://raw.githubusercontent.com/Monster-Train-2-Modding-Group/MoreEvents-Reloaded/main/screenshots/UnitQuestA.jpg)
@@ -31,6 +31,12 @@ It is **highly** recommended to use a mod manager (Thunderstore Mod Manager, Gal
 If you don't know which mod manager to choose, then Gale Mod Manager or r2modman are preferred. Gale gives a more modern interface while r2modman UI's is similar to Thunderstore Mod Manager without the advertisements. For more information on how to install mods visit the [wiki tutorial page](https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/wiki/Installing-Mods)
 
 Once installed via mod manager or manually. Run the game once to populate the victory combinations you have previously won with.
+
+## Incompatibilities
+
+**DivineWar (by TheCinderHearth) — Soft Incompatibility**  
+Both mods will still run together without crashing, but the Essences defined in the DivineWar mod will not be usable in the DivineAltar event.
+See [EssenceData](https://github.com/Monster-Train-2-Modding-Group/EssenceData#incompatibilities)
 
 ## Lastly
 

@@ -4,7 +4,7 @@ using Conductor.Interfaces;
 
 namespace MoreEvents_Reloaded.Plugin.code.rewards
 {
-    public sealed class BuildACardRewardData : GrantableRewardData, IRewardPreviewProvider, ICardGiverReward
+    public sealed class BuildACardRewardData : GrantableRewardData, IRewardPreviewProvider, IRewardWithCards
     {
         [Header("GrantUpgradedCached CardReward")]
         [SerializeField]

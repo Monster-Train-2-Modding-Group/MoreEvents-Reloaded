@@ -196,19 +196,7 @@
               "animation": "attack",
               "skeleton": "@SpikedriverColony_Attack"
             }
-          ],
-          "transform": {
-            "position": {
-              "x": 0,
-              "y": -0.60,
-              "z": 0
-            },
-            "scale": {
-              "x": 1,
-              "y": 1,
-              "z": 1
-            }
-          }
+          ]
         }
       }
     }
