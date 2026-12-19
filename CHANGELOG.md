@@ -1,3 +1,6 @@
+## V0.3.3
+- Fix grammar error in SpikedriverColony's Essence.
+
 ## V0.3.2
 - Updating dependencies and technical migrations
 - Adjusted positioning of SpikedriverColony.

@@ -22,7 +22,7 @@ MT1 Events
   * SpellMerge - Nexus Spike 
 
 New Original Events
-  * Divine Altar - This events allows you the option to fuse one unit into another, like Divine Temples did in MT1. It costs nothing, but the event is slightly rarer than others. The event also features buffed Divine Temple upgrades.
+  * Divine Altar - This events allows you the option to fuse one unit into another, like Divine Temples did in MT1. It costs nothing, so the event is slightly rarer than others. The event also features buffed Divine Temple upgrades.
 
 ## Installation
 
@@ -35,14 +35,20 @@ Once installed via mod manager or manually. Run the game once to populate the vi
 ## Incompatibilities
 
 **DivineWar (by TheCinderHearth) — Soft Incompatibility**  
-Both mods will still run together without crashing, but the Essences defined in the DivineWar mod will not be usable in the DivineAltar event.
+Both mods will still run together without crashing, the Essences for MT1 defined in the DivineWar mod will not be usable in the DivineAltar event, Essences used will be those provided in the EssenceData mod.
 See [EssenceData](https://github.com/Monster-Train-2-Modding-Group/EssenceData#incompatibilities)
+
+## TODO
+
+* Fully translate the mod in all langauges, I would appreciate help here otherwise I will try to find existing localizations to use and use Google translate as a last resort! Google Translate is likely for Spanish, Korean, Japanese, and Traditional Chinese as the game was not available in those languages.
+* Port more MT1 cards and integrate with GravitonGamer's Relics Reloaded mod (I have permission, this mod will remove the MT1 event artifacts from the MegaRelicRool and make them available in their own event).
+* More original completely brand new events are in the works
 
 ## Lastly
 
 We are not responsible for any unintended behavior / damage that results from using this mod. Use responsibly.
 
-Do not play daily challenges with this mod enabled.
+Do not play daily challenges with this mod enabled, as the extra events will skew the events selected will desync the game state with players without mods installed, leading to a potential ban.
 
 ## Final
 
